@@ -12,8 +12,8 @@ import SwiftUI
 
 struct Reservations: Identifiable{
     let id: Int
-    let appointement: Date
-    let comment:String?
+    var appointement: Date
+    var comment:String?
     let type:ReservationType
     
     init(id: Int, appointement: Date, comment: String? = "", type: ReservationType) {
@@ -30,7 +30,7 @@ struct Reservations: Identifiable{
 enum ReservationType: String{
     case walkin = "walkIn"
     case online = "online"
-    case none
+    case none = " none "
     
     
  

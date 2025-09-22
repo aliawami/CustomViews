@@ -8,27 +8,65 @@
 import SwiftUI
 
 struct ReservationsView: View {
-    let reservations: [Reservations]
+    @Binding var reservations: [Reservations]
+    @State private var descend: Bool = true
     
     
     var body: some View {
         VStack {
-            List{
-                ForEach( reservations){ reservation in
-                    HStack{
-                        Text(reservation.id.description)
-                        Text(reservation.appointement.myFormat)
-                            .frame(maxWidth: .infinity)
-                        Text(reservation.type.rawValue)
-                            .padding(.horizontal)
-                            .overlay{
-                                RoundedRectangle(cornerRadius: 8)
-                                    
-                                    .stroke(reservation.type.color, lineWidth: 1.0)
-                            }
-                    }
+            HStack{
+                Spacer()
+                Button(action: {
+                    descend.toggle()
+                }){
+                    Image(systemName: descend ?  "arrow.down" : "arrow.up")
                 }
             }
+            .padding(.horizontal)
+            .padding(.bottom)
+            List( $reservations, id:\.id, editActions: .move){ reserve in
+                ReservationRow(reservation: reserve.wrappedValue)
+                    .padding(.vertical, 2)
+            }
+            .listStyle(.plain)
+            .toolbar{
+                EditButton()
+            }
+            
+            
+            
+            /*
+             ScrollView {
+                 VStack{
+                     Section(header:HStack{
+                         Text("id")
+                         Text("Appointment")
+                             .frame(maxWidth: .infinity)
+                         Text("Type")
+                             .padding(.horizontal)
+                         
+                     }) {
+                         ForEach( reservations){ reservation in
+                             HStack{
+                                 Text(reservation.id.description)
+                                 Text(reservation.appointement.myFormat)
+                                     .frame(maxWidth: .infinity)
+                                 Text(reservation.type.rawValue)
+                                     .padding(.horizontal)
+                                     .overlay{
+                                         RoundedRectangle(cornerRadius: 8)
+                                             
+                                             .stroke(reservation.type.color, lineWidth: 1.0)
+                                     }
+                             }
+                         }
+                     }
+                 }
+                 
+                 
+                 
+             }
+             */
             
             
             
@@ -40,7 +78,10 @@ struct ReservationsView: View {
 }
 
 #Preview {
-    ReservationsView(reservations: Reservations.sampleData)
+    NavigationStack{
+        ReservationsView(reservations: .constant(Reservations.sampleData))
+    }
+    
 }
 
 

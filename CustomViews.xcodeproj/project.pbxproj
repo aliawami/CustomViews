@@ -7,18 +7,33 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		90B6B6342E81188F005126F4 /* LogingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6332E81188F005126F4 /* LogingView.swift */; };
+		90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6352E812C2E005126F4 /* ReservationListView.swift */; };
+		90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6372E812C4A005126F4 /* Reservations.swift */; };
 		90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */; };
 		90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D502E7A75F100F9A50A /* ContentView.swift */; };
 		90C71D532E7A75F300F9A50A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90C71D522E7A75F300F9A50A /* Assets.xcassets */; };
 		90C71D562E7A75F300F9A50A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90C71D552E7A75F300F9A50A /* Preview Assets.xcassets */; };
+		90C71D5D2E7A8C3500F9A50A /* MiddleStepper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D5C2E7A8C3500F9A50A /* MiddleStepper.swift */; };
+		90C71D5F2E7A9B1A00F9A50A /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D5E2E7A9B1A00F9A50A /* CardView.swift */; };
+		90C71D612E7BE37E00F9A50A /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D602E7BE37D00F9A50A /* MapView.swift */; };
+		90C71D632E7BE39F00F9A50A /* DistanceCalculation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D622E7BE39F00F9A50A /* DistanceCalculation.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		90B6B6332E81188F005126F4 /* LogingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogingView.swift; sourceTree = "<group>"; };
+		90B6B6352E812C2E005126F4 /* ReservationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservationListView.swift; sourceTree = "<group>"; };
+		90B6B6372E812C4A005126F4 /* Reservations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reservations.swift; sourceTree = "<group>"; };
 		90C71D4B2E7A75F100F9A50A /* CustomViews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CustomViews.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomViewsApp.swift; sourceTree = "<group>"; };
 		90C71D502E7A75F100F9A50A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		90C71D522E7A75F300F9A50A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		90C71D552E7A75F300F9A50A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		90C71D5C2E7A8C3500F9A50A /* MiddleStepper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiddleStepper.swift; sourceTree = "<group>"; };
+		90C71D5E2E7A9B1A00F9A50A /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		90C71D602E7BE37D00F9A50A /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		90C71D622E7BE39F00F9A50A /* DistanceCalculation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceCalculation.swift; sourceTree = "<group>"; };
+		90C71D642E7BEA0E00F9A50A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,10 +66,18 @@
 		90C71D4D2E7A75F100F9A50A /* CustomViews */ = {
 			isa = PBXGroup;
 			children = (
+				90C71D642E7BEA0E00F9A50A /* Info.plist */,
 				90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */,
 				90C71D502E7A75F100F9A50A /* ContentView.swift */,
 				90C71D522E7A75F300F9A50A /* Assets.xcassets */,
 				90C71D542E7A75F300F9A50A /* Preview Content */,
+				90C71D5C2E7A8C3500F9A50A /* MiddleStepper.swift */,
+				90C71D5E2E7A9B1A00F9A50A /* CardView.swift */,
+				90B6B6332E81188F005126F4 /* LogingView.swift */,
+				90B6B6352E812C2E005126F4 /* ReservationListView.swift */,
+				90B6B6372E812C4A005126F4 /* Reservations.swift */,
+				90C71D602E7BE37D00F9A50A /* MapView.swift */,
+				90C71D622E7BE39F00F9A50A /* DistanceCalculation.swift */,
 			);
 			path = CustomViews;
 			sourceTree = "<group>";
@@ -137,8 +160,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				90C71D632E7BE39F00F9A50A /* DistanceCalculation.swift in Sources */,
+				90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */,
 				90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */,
 				90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */,
+				90C71D612E7BE37E00F9A50A /* MapView.swift in Sources */,
+				90B6B6342E81188F005126F4 /* LogingView.swift in Sources */,
+				90C71D5F2E7A9B1A00F9A50A /* CardView.swift in Sources */,
+				90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */,
+				90C71D5D2E7A8C3500F9A50A /* MiddleStepper.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,6 +305,7 @@
 				DEVELOPMENT_TEAM = FHBJTCA4K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CustomViews/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -304,6 +335,7 @@
 				DEVELOPMENT_TEAM = FHBJTCA4K5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CustomViews/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

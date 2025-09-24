@@ -15,26 +15,50 @@ struct Reservations: Identifiable{
     var appointement: Date
     var comment:String?
     let type:ReservationType
+    var status: ReservationStatus
     
-    init(id: Int, appointement: Date, comment: String? = "", type: ReservationType) {
+    init(id: Int, appointement: Date, comment: String? = "", type: ReservationType, status: ReservationStatus = .new) {
         self.id = id
         self.appointement = appointement
         self.comment = comment
         self.type = type
+        self.status = status
     }
     
     
 }
 
+enum ReservationStatus: String, CaseIterable{
+    case new
+    case reserved
+    case cancelled
+    case accepted
+    case completed
+    
+}
 
-enum ReservationType: String{
-    case walkin = "walkIn"
+
+
+
+enum ReservationType: String, CaseIterable, Equatable{
     case online = "online"
+    case walkin = "walkIn"
+    
     case none = " none "
     
     
- 
+    static func == (lhs: Self, rhs: Self) -> Bool{
+        lhs.rawValue == rhs.rawValue
+    }
+    
 }
+
+//extension ReservationType: Equatable{
+//    func == (lhs: Self, rhs: Self) -> Bool{
+//        lhs.rawValue == rhs.rawValue
+//    }
+//    
+//}
 
 extension ReservationType: Decodable{
     init(from decoder: Decoder) throws {

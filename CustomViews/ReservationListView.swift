@@ -10,7 +10,14 @@ import SwiftUI
 struct ReservationsView: View {
     @Binding var reservations: [Reservations]
     @State private var descend: Bool = true
-    
+    var groupedBy:[ReservationType: [Reservations]]{
+        return ReservationType.allCases.reduce(into: [:]) { partialResult, type in
+            let items = Reservations.sampleData.filter { reservation in
+                reservation.type == type
+            }
+            partialResult[type, default: []].append(contentsOf: items)
+        }
+    }
     
     var body: some View {
         VStack {
@@ -24,14 +31,27 @@ struct ReservationsView: View {
             }
             .padding(.horizontal)
             .padding(.bottom)
-            List( $reservations, id:\.id, editActions: .move){ reserve in
-                ReservationRow(reservation: reserve.wrappedValue)
-                    .padding(.vertical, 2)
+            List {
+                ForEach(ReservationType.allCases, id: \.self) { type in
+                    if let groupedReservations = groupedBy[type] {
+                        Section(header: Text(type.rawValue)) { // Optional: Add a header with the enum's raw value
+                            ForEach(groupedReservations) { reservation in
+                                // Pass the reservation directly, no .wrappedValue is needed
+                                ReservationRow(reservation: reservation)
+                                    .padding(.vertical, 2)
+                            }
+                        }
+                    }
+                }
             }
-            .listStyle(.plain)
-            .toolbar{
-                EditButton()
-            }
+//            List( $reservations, id:\.id, editActions: .move){ reserve in
+//                ReservationRow(reservation: reserve.wrappedValue)
+//                    .padding(.vertical, 2)
+//            }
+//            .listStyle(.plain)
+//            .toolbar{
+//                EditButton()
+//            }
             
             
             

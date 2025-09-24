@@ -11,6 +11,11 @@
 		90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6352E812C2E005126F4 /* ReservationListView.swift */; };
 		90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6372E812C4A005126F4 /* Reservations.swift */; };
 		90B6B63A2E815221005126F4 /* ReservationRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6392E815220005126F4 /* ReservationRow.swift */; };
+		90B6B63C2E83CDF5005126F4 /* ReservationListService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B63B2E83CDF5005126F4 /* ReservationListService.swift */; };
+		90B6B63E2E83DB80005126F4 /* GroupExample.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B63D2E83DB80005126F4 /* GroupExample.swift */; };
+		90B6B6402E83E4ED005126F4 /* TodayReservationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */; };
+		90B6B6422E83E58D005126F4 /* OrderAdmitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */; };
+		90B6B6442E83E5FA005126F4 /* Orders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6432E83E5FA005126F4 /* Orders.swift */; };
 		90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */; };
 		90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D502E7A75F100F9A50A /* ContentView.swift */; };
 		90C71D532E7A75F300F9A50A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90C71D522E7A75F300F9A50A /* Assets.xcassets */; };
@@ -26,6 +31,11 @@
 		90B6B6352E812C2E005126F4 /* ReservationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservationListView.swift; sourceTree = "<group>"; };
 		90B6B6372E812C4A005126F4 /* Reservations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reservations.swift; sourceTree = "<group>"; };
 		90B6B6392E815220005126F4 /* ReservationRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservationRow.swift; sourceTree = "<group>"; };
+		90B6B63B2E83CDF5005126F4 /* ReservationListService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservationListService.swift; sourceTree = "<group>"; };
+		90B6B63D2E83DB80005126F4 /* GroupExample.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupExample.swift; sourceTree = "<group>"; };
+		90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayReservationListView.swift; sourceTree = "<group>"; };
+		90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderAdmitionView.swift; sourceTree = "<group>"; };
+		90B6B6432E83E5FA005126F4 /* Orders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Orders.swift; sourceTree = "<group>"; };
 		90C71D4B2E7A75F100F9A50A /* CustomViews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CustomViews.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomViewsApp.swift; sourceTree = "<group>"; };
 		90C71D502E7A75F100F9A50A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -52,7 +62,6 @@
 		90C71D422E7A75F100F9A50A = {
 			isa = PBXGroup;
 			children = (
-				90B6B6392E815220005126F4 /* ReservationRow.swift */,
 				90C71D4D2E7A75F100F9A50A /* CustomViews */,
 				90C71D4C2E7A75F100F9A50A /* Products */,
 			);
@@ -79,7 +88,13 @@
 				90B6B6332E81188F005126F4 /* LogingView.swift */,
 				90B6B6352E812C2E005126F4 /* ReservationListView.swift */,
 				90B6B6372E812C4A005126F4 /* Reservations.swift */,
+				90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */,
+				90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */,
+				90B6B6432E83E5FA005126F4 /* Orders.swift */,
+				90B6B6392E815220005126F4 /* ReservationRow.swift */,
+				90B6B63B2E83CDF5005126F4 /* ReservationListService.swift */,
 				90C71D602E7BE37D00F9A50A /* MapView.swift */,
+				90B6B63D2E83DB80005126F4 /* GroupExample.swift */,
 				90C71D622E7BE39F00F9A50A /* DistanceCalculation.swift */,
 			);
 			path = CustomViews;
@@ -167,8 +182,13 @@
 				90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */,
 				90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */,
 				90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */,
+				90B6B63C2E83CDF5005126F4 /* ReservationListService.swift in Sources */,
 				90C71D612E7BE37E00F9A50A /* MapView.swift in Sources */,
+				90B6B6402E83E4ED005126F4 /* TodayReservationListView.swift in Sources */,
+				90B6B63E2E83DB80005126F4 /* GroupExample.swift in Sources */,
 				90B6B6342E81188F005126F4 /* LogingView.swift in Sources */,
+				90B6B6442E83E5FA005126F4 /* Orders.swift in Sources */,
+				90B6B6422E83E58D005126F4 /* OrderAdmitionView.swift in Sources */,
 				90C71D5F2E7A9B1A00F9A50A /* CardView.swift in Sources */,
 				90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */,
 				90C71D5D2E7A8C3500F9A50A /* MiddleStepper.swift in Sources */,

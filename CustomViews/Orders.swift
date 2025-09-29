@@ -14,6 +14,12 @@ struct Orders: Identifiable{
     let userName: String
     let reservation: Reservations
     let orderStatus: OrderStatus
+    var items:[CartItems]
+    var total:Double{
+        items.reduce(into: 0.0) { partialResult, cartItem in
+            partialResult += cartItem.total
+        }
+    }
     
    
     
@@ -33,6 +39,8 @@ enum OrderStatus: String, CaseIterable{
 
 extension Orders{
     static let sampleData = [
-        Orders(id: 1, createdAt: Date.now, userName: "Ali", reservation: Reservations.sampleData.first!, orderStatus: .new)
+        Orders(id: 1, createdAt: Date.now, userName: "Ali", reservation: Reservations.sampleData.first!, orderStatus: .new, items: Products.sampleData.map({ product in
+            CartItems(product: product,quantity: 1 )
+        }))
     ]
 }

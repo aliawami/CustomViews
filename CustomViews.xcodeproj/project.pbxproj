@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		905C19E12E8A5A7B00317161 /* CartItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905C19E02E8A5A7A00317161 /* CartItemCell.swift */; };
+		905C19E32E8A618C00317161 /* CartService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905C19E22E8A618C00317161 /* CartService.swift */; };
+		909DF2242E8A8990009830E9 /* ProductInfoAdding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 909DF2232E8A8990009830E9 /* ProductInfoAdding.swift */; };
 		90B6B6342E81188F005126F4 /* LogingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6332E81188F005126F4 /* LogingView.swift */; };
 		90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6352E812C2E005126F4 /* ReservationListView.swift */; };
 		90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6372E812C4A005126F4 /* Reservations.swift */; };
@@ -16,6 +19,12 @@
 		90B6B6402E83E4ED005126F4 /* TodayReservationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */; };
 		90B6B6422E83E58D005126F4 /* OrderAdmitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */; };
 		90B6B6442E83E5FA005126F4 /* Orders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6432E83E5FA005126F4 /* Orders.swift */; };
+		90B6B6462E851009005126F4 /* Products.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6452E851009005126F4 /* Products.swift */; };
+		90B6B6482E85118A005126F4 /* CartItems.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6472E85118A005126F4 /* CartItems.swift */; };
+		90B6B64A2E851490005126F4 /* CartItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B6492E851490005126F4 /* CartItemView.swift */; };
+		90B6B64C2E852F8D005126F4 /* ProductAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B64B2E852F8C005126F4 /* ProductAddView.swift */; };
+		90B6B64E2E8A52B1005126F4 /* CartListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B64D2E8A52B1005126F4 /* CartListView.swift */; };
+		90B6B6502E8A577C005126F4 /* MiddleStepperWithDelete.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B6B64F2E8A577C005126F4 /* MiddleStepperWithDelete.swift */; };
 		90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */; };
 		90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C71D502E7A75F100F9A50A /* ContentView.swift */; };
 		90C71D532E7A75F300F9A50A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90C71D522E7A75F300F9A50A /* Assets.xcassets */; };
@@ -27,6 +36,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		905C19E02E8A5A7A00317161 /* CartItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItemCell.swift; sourceTree = "<group>"; };
+		905C19E22E8A618C00317161 /* CartService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartService.swift; sourceTree = "<group>"; };
+		909DF2232E8A8990009830E9 /* ProductInfoAdding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductInfoAdding.swift; sourceTree = "<group>"; };
 		90B6B6332E81188F005126F4 /* LogingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogingView.swift; sourceTree = "<group>"; };
 		90B6B6352E812C2E005126F4 /* ReservationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReservationListView.swift; sourceTree = "<group>"; };
 		90B6B6372E812C4A005126F4 /* Reservations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reservations.swift; sourceTree = "<group>"; };
@@ -36,6 +48,12 @@
 		90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayReservationListView.swift; sourceTree = "<group>"; };
 		90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderAdmitionView.swift; sourceTree = "<group>"; };
 		90B6B6432E83E5FA005126F4 /* Orders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Orders.swift; sourceTree = "<group>"; };
+		90B6B6452E851009005126F4 /* Products.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Products.swift; sourceTree = "<group>"; };
+		90B6B6472E85118A005126F4 /* CartItems.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItems.swift; sourceTree = "<group>"; };
+		90B6B6492E851490005126F4 /* CartItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItemView.swift; sourceTree = "<group>"; };
+		90B6B64B2E852F8C005126F4 /* ProductAddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductAddView.swift; sourceTree = "<group>"; };
+		90B6B64D2E8A52B1005126F4 /* CartListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartListView.swift; sourceTree = "<group>"; };
+		90B6B64F2E8A577C005126F4 /* MiddleStepperWithDelete.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiddleStepperWithDelete.swift; sourceTree = "<group>"; };
 		90C71D4B2E7A75F100F9A50A /* CustomViews.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CustomViews.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		90C71D4E2E7A75F100F9A50A /* CustomViewsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomViewsApp.swift; sourceTree = "<group>"; };
 		90C71D502E7A75F100F9A50A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -88,9 +106,18 @@
 				90B6B6332E81188F005126F4 /* LogingView.swift */,
 				90B6B6352E812C2E005126F4 /* ReservationListView.swift */,
 				90B6B6372E812C4A005126F4 /* Reservations.swift */,
+				90B6B64B2E852F8C005126F4 /* ProductAddView.swift */,
+				909DF2232E8A8990009830E9 /* ProductInfoAdding.swift */,
 				90B6B63F2E83E4ED005126F4 /* TodayReservationListView.swift */,
 				90B6B6412E83E58D005126F4 /* OrderAdmitionView.swift */,
+				90B6B6492E851490005126F4 /* CartItemView.swift */,
 				90B6B6432E83E5FA005126F4 /* Orders.swift */,
+				90B6B6472E85118A005126F4 /* CartItems.swift */,
+				90B6B64D2E8A52B1005126F4 /* CartListView.swift */,
+				905C19E02E8A5A7A00317161 /* CartItemCell.swift */,
+				905C19E22E8A618C00317161 /* CartService.swift */,
+				90B6B6452E851009005126F4 /* Products.swift */,
+				90B6B64F2E8A577C005126F4 /* MiddleStepperWithDelete.swift */,
 				90B6B6392E815220005126F4 /* ReservationRow.swift */,
 				90B6B63B2E83CDF5005126F4 /* ReservationListService.swift */,
 				90C71D602E7BE37D00F9A50A /* MapView.swift */,
@@ -178,19 +205,28 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				905C19E12E8A5A7B00317161 /* CartItemCell.swift in Sources */,
 				90C71D632E7BE39F00F9A50A /* DistanceCalculation.swift in Sources */,
 				90B6B6362E812C2E005126F4 /* ReservationListView.swift in Sources */,
 				90C71D512E7A75F100F9A50A /* ContentView.swift in Sources */,
 				90C71D4F2E7A75F100F9A50A /* CustomViewsApp.swift in Sources */,
 				90B6B63C2E83CDF5005126F4 /* ReservationListService.swift in Sources */,
+				909DF2242E8A8990009830E9 /* ProductInfoAdding.swift in Sources */,
 				90C71D612E7BE37E00F9A50A /* MapView.swift in Sources */,
+				90B6B6482E85118A005126F4 /* CartItems.swift in Sources */,
 				90B6B6402E83E4ED005126F4 /* TodayReservationListView.swift in Sources */,
+				90B6B64C2E852F8D005126F4 /* ProductAddView.swift in Sources */,
+				905C19E32E8A618C00317161 /* CartService.swift in Sources */,
 				90B6B63E2E83DB80005126F4 /* GroupExample.swift in Sources */,
+				90B6B64E2E8A52B1005126F4 /* CartListView.swift in Sources */,
 				90B6B6342E81188F005126F4 /* LogingView.swift in Sources */,
 				90B6B6442E83E5FA005126F4 /* Orders.swift in Sources */,
 				90B6B6422E83E58D005126F4 /* OrderAdmitionView.swift in Sources */,
+				90B6B6502E8A577C005126F4 /* MiddleStepperWithDelete.swift in Sources */,
 				90C71D5F2E7A9B1A00F9A50A /* CardView.swift in Sources */,
 				90B6B6382E812C4B005126F4 /* Reservations.swift in Sources */,
+				90B6B6462E851009005126F4 /* Products.swift in Sources */,
+				90B6B64A2E851490005126F4 /* CartItemView.swift in Sources */,
 				90C71D5D2E7A8C3500F9A50A /* MiddleStepper.swift in Sources */,
 				90B6B63A2E815221005126F4 /* ReservationRow.swift in Sources */,
 			);
